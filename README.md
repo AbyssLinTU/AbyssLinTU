@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg">
+  <img src="assets/workflow-light.svg" width="860" alt="Workflow: idea, code, AI agent with RAG, memory and tools, release">
+</picture>
+
 # Hi, I'm Heorhii Kravchenko
 
 I'm a software engineer based in the Czech Republic. I automate business processes and integrate RAG and AI agents into applications, mostly with TypeScript and Python.
@@ -13,6 +18,12 @@ The platform has user accounts, saved credentials, run history, and monitoring w
 ### RAG and AI agents inside applications
 
 - [Espanso Studio](https://github.com/AbyssLinTU/espanso-studio) is my open source desktop app for Espanso, a text expander. Its built-in assistant answers questions from the documentation and drafts macros, which you check in the editor before saving. It combines full-text and vector search in a local SQLite database and works with OpenAI, Gemini, Anthropic and Ollama.
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/espanso-dark.svg">
+    <img src="assets/espanso-light.svg" width="860" alt="A macro built in Espanso Studio: typing :sign inserts a signature">
+  </picture>
+
 - The [C# version of my-n8n](https://github.com/AbyssLinTU/n8n-cs) has an AI step: it sends a prompt to OpenAI or Gemini in the middle of a workflow and passes the answer to the next step.
 - A prototype mobile gallery in React Native finds photos by description, using Gemini embeddings and pgvector.
 
