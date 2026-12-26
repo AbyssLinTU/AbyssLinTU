@@ -13,7 +13,7 @@ The platform has user accounts, saved credentials, run history, and monitoring w
 ### RAG and AI agents inside applications
 
 - [Espanso Studio](https://github.com/AbyssLinTU/espanso-studio) is my open source desktop app for Espanso, a text expander. Its built-in assistant answers questions from the documentation and drafts macros, which you check in the editor before saving. It combines full-text and vector search in a local SQLite database and works with OpenAI, Gemini, Anthropic and Ollama.
-- The [C# version of my-n8n](https://github.com/AbyssLinTU/my-n8n/tree/csharp-port) has an AI step: it sends a prompt to OpenAI or Gemini in the middle of a workflow and passes the answer to the next step.
+- The [C# version of my-n8n](https://github.com/AbyssLinTU/n8n-cs) has an AI step: it sends a prompt to OpenAI or Gemini in the middle of a workflow and passes the answer to the next step.
 - A prototype mobile gallery in React Native finds photos by description, using Gemini embeddings and pgvector.
 
 Right now I'm going deeper into RAG backends in Python with FastAPI, LangChain and pgvector.
